@@ -1,6 +1,9 @@
 # 📂 운영체제
 
 - **인원:** taeheoki, acho
+- 스터디 교재
+  - 교재: 운영체제와 정보기술의 원리
+  - 참고강의: [KOCW 운영체제](http://www.kocw.net/home/search/kemView.do?kemId=1046323)
 
 <br>
 
